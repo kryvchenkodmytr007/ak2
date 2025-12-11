@@ -1,0 +1,4 @@
+/home/ubuntu/AK/laba2/build/CMakeFiles/hello.dir
+/home/ubuntu/AK/laba2/build/CMakeFiles/main.dir
+/home/ubuntu/AK/laba2/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/AK/laba2/build/CMakeFiles/rebuild_cache.dir
